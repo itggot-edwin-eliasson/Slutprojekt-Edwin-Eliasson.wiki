@@ -1,4 +1,4 @@
-### **Målgruppsanalys**
+## **Målgruppsanalys**
 
 Företagets målgrupp är först och främst till familjer som vill hålla koll på andras aktiviteter, ärenden m.m., men också för personer som skulle vilja ha ett mer organiserat liv.
 
