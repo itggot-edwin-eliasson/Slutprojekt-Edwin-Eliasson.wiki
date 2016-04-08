@@ -4,4 +4,5 @@ Företagets målgrupp är först och främst till familjer som vill hålla koll 
 
 En familj på flera personer ska kunna hålla reda på saker som inköpslistor,önskelistor, To-Do-listor och packlistor och kunna välja vilka av dessa man vill dela med de andra. Detta fungerar självklart för enstaka personer och kompisgrupper också.
 
+## **Personas**
 
