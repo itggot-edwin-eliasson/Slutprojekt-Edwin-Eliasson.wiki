@@ -10,3 +10,4 @@ För att lösa detta kan man erbjuda en gratisversion av produkten med begränsa
 
 ## **Personas**
 
+![](https://s3.amazonaws.com/uifaces/faces/twitter/dancounsell/128.jpg)
