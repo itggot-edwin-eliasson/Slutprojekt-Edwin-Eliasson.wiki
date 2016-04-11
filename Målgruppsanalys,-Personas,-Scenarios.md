@@ -10,4 +10,7 @@ För att lösa detta kan man erbjuda en gratisversion av produkten med begränsa
 
 ## **Personas**
 
+### Samuel Svensson
+Samuel är 37 år gammal och bor tillsammans med sin fru, Linda, och sin 3 åriga dotter, Ida. Han jobbar som TV-reparatör på firman TV-isted Repairs. Han har ofta ganska hektiska dagar och gillar därmed att planera dem. Efter jobbet hämtar han sin dotter på dagis, bara varannan dag då han och hans fru turas om att hämta och lämna. På fritiden gillar han att umgås med sin dotter och fru och ta det lugnt framför TV:n.
+
 ![](https://s3.amazonaws.com/uifaces/faces/twitter/dancounsell/128.jpg)
