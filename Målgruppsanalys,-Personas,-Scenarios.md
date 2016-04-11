@@ -14,3 +14,18 @@ För att lösa detta kan man erbjuda en gratisversion av produkten med begränsa
 Samuel är 37 år gammal och bor tillsammans med sin fru, Linda, och sin 3 åriga dotter, Ida. Han jobbar som TV-reparatör på firman TV-isted Repairs. Han har ofta ganska hektiska dagar och gillar därmed att planera dem. Efter jobbet hämtar han sin dotter på dagis, bara varannan dag då han och hans fru turas om att hämta och lämna. På fritiden gillar han att umgås med sin dotter och fru och ta det lugnt framför TV:n.
 
 ![](https://s3.amazonaws.com/uifaces/faces/twitter/dancounsell/128.jpg)
+
+###Petra Sandkvist
+Petra är 21 år gammal och är en student på Chalmers tekniska högskola. Hon spenderar stora delar av sin tid i klassrum, föreläsningssalar, bibliotek och grupprum där hon arbetar, pluggar och är på förläsningar. Petra är också lite av en partypingla och gillar att spendera helgerna med kompisar på en bar, club eller i soffan med en Norrlands Guld i handen.
+
+![](https://s3.amazonaws.com/uifaces/faces/twitter/evagiselle/128.jpg)
+
+###Lennart Oskasson
+Lennart är 69 år, fortfarande pigg och sprallig som en mört, och har ganska nyss gått i pension. Han bor tillsammans med sin fru, Berit, som är 66 år och också har gått i pension. De har nu som mål att se så mycket av världen som möjligt innan det är för sent och har redan på 2 år åkt på 5 utlandsresor och tänker fortsätta i denna takt. Lennart är en väldigt organiserad person och gillar att planera resorna från början till slut. När han inte är ute och reser gör han just detta, planerar resor och läser på sig om dit de ska, men hjälper också till med bostadsområdet där han bor.
+
+![](https://s3.amazonaws.com/uifaces/faces/twitter/commadelimited/128.jpg)
+
+###Maja Skog
+Maja är 45 år gammal och jobbar som svenskalärare på högstadiet i Jönköping. Hon har sammanlagt 3 klasser, en 7:a och två 8:or. Hon använder sig mycket av presentationer och till det en lista med stödord så att hon inte blandar ihop de olika presentationerna hon har varje dag.
+
+![](https://s3.amazonaws.com/uifaces/faces/twitter/brynn/128.jpg)
