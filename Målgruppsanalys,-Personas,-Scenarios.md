@@ -32,3 +32,5 @@ Maja är 45 år gammal och jobbar som svenskalärare på högstadiet i Jönköpi
 
 ## **Scenarios**
 
+###Skapa konto
+Samuel har precis fått berättat för sig av en arbetskamrat att det finns en applikation/hemsida för listor som kan hjälpa en i vardagen. Efter jobbet åker han och hämtar sin dotter från dagis och åker hem. Han slår sig ner i soffan, tar fram sin laptop och går in på hemsidan som hans arbetskamrat pratade om. Där välkomnas han och blir frågad om han vill logga in eller skapa ett konto, tillsammans med en kort beskrivning av sidan. Han klickar på “skapa konto” och en ruta kommer upp där sidan frågar om han vill ha ett gratis konto med begränsad användning, eller ha ett premiumkonto för en liten summa pengar varje månad. Samuel klickar på gratis konto knappen och tas vidare till en sida med en massa fält för namn, mail och lösenord. Han fyller i fälten, klickar på fortsätt som finns nedanför fälten och kommer in på startsidan.
