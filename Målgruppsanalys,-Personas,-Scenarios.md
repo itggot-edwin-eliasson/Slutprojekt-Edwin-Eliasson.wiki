@@ -29,3 +29,6 @@ Lennart är 69 år, fortfarande pigg och sprallig som en mört, och har ganska n
 Maja är 45 år gammal och jobbar som svenskalärare på högstadiet i Jönköping. Hon har sammanlagt 3 klasser, en 7:a och två 8:or. Hon använder sig mycket av presentationer och till det en lista med stödord så att hon inte blandar ihop de olika presentationerna hon har varje dag.
 
 ![](https://s3.amazonaws.com/uifaces/faces/twitter/brynn/128.jpg)
+
+## **Scenarios**
+
