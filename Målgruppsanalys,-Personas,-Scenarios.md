@@ -48,5 +48,8 @@ Petra Sandkvist ska fixa en fest grupp tillsammans med sina kompisar där de kom
 Lennart är inte klar med sin planering från gårdagen på resan och går in på listan. Han klickar på _Lägg till_ knappen och 
 fortsätter på listan.
 
+###Ta bort lista
+Samuel är klar med ett av sina arbeten och ska ta bort listan för det arbetet. Han går in på listan och klickar på _Ta bort_ och godkänner sedan på rutan som kommer upp.
+
 ###Logga ut
 Petra är klar för dagen och ska logga ut från *ToDo-list*. Hon klickar på _Settings_ knappen och klickar på _Logga ut_.
