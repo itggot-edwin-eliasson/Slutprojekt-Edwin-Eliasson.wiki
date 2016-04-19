@@ -43,3 +43,10 @@ Lennart Oskarsson ska börja planera en resa till Tyskland för att uppleva Okto
 
 ###Skapa grupper
 Petra Sandkvist ska fixa en fest grupp tillsammans med sina kompisar där de kommer ha bland annat inköpslista och inbjudningslista. Petra går in på hemsidan och klickar på _Skapa ny grupp_ på startsidan och tas till en sida där hon kan fylla i vad hon vill att den ska heta och vilka som ska vara med. Hon fyller i gruppens namn och börjar bjuda in sina kompisar.
+
+###Redigera lista
+Lennart är inte klar med sin planering från gårdagen på resan och går in på listan. Han klickar på _Lägg till_ knappen och 
+fortsätter på listan.
+
+###Logga ut
+Petra är klar för dagen och ska logga ut från *ToDo-list*. Hon klickar på _Settings_ knappen och klickar på _Logga ut_.
