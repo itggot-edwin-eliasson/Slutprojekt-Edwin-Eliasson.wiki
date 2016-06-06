@@ -1,4 +1,4 @@
-#Första mockup
+#Mockup
 
 ###Framsida:
 ![](https://github.com/itggot-edwin-eliasson/Slutprojekt-Edwin-Eliasson/blob/master/pictures/20160420_150953.jpg)
@@ -24,7 +24,7 @@
 ![](https://github.com/itggot-edwin-eliasson/Slutprojekt-Edwin-Eliasson/blob/master/pictures/20160420_151157.jpg)
 
 
-###List innehåll/grupper:
+###Listinnehåll/grupper:
 ![](https://github.com/itggot-edwin-eliasson/Slutprojekt-Edwin-Eliasson/blob/master/pictures/20160420_151224.jpg)
 
 
@@ -34,3 +34,33 @@
 
 ###Logga ut:
 ![](https://github.com/itggot-edwin-eliasson/Slutprojekt-Edwin-Eliasson/blob/master/pictures/20160420_151251.jpg)
+
+
+#Recursion
+
+###Listor/Grupper
+![](https://github.com/itggot-edwin-eliasson/Slutprojekt-Edwin-Eliasson/blob/master/pictures/Edit/20160606_205158.jpg)
+
+
+###Skapa grupper
+![](https://github.com/itggot-edwin-eliasson/Slutprojekt-Edwin-Eliasson/blob/master/pictures/Edit/20160606_205209.jpg)
+
+
+###Skapa listor
+![](https://github.com/itggot-edwin-eliasson/Slutprojekt-Edwin-Eliasson/blob/master/pictures/Edit/20160606_205224.jpg)
+
+
+###Listinnehåll/Grupper
+![](https://github.com/itggot-edwin-eliasson/Slutprojekt-Edwin-Eliasson/blob/master/pictures/Edit/20160606_205310.jpg)
+
+
+###Skapa listinnehåll
+![](https://github.com/itggot-edwin-eliasson/Slutprojekt-Edwin-Eliasson/blob/master/pictures/Edit/20160606_205317.jpg)
+
+
+###Ta bort lista
+![](https://github.com/itggot-edwin-eliasson/Slutprojekt-Edwin-Eliasson/blob/master/pictures/Edit/20160606_205459.jpg)
+
+
+###Logga ut/ta bort grupper
+![](https://github.com/itggot-edwin-eliasson/Slutprojekt-Edwin-Eliasson/blob/master/pictures/Edit/20160606_205413.jpg)
