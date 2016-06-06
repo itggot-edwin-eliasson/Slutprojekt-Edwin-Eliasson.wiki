@@ -64,3 +64,29 @@
 
 ###Logga ut/ta bort grupper
 ![](https://github.com/itggot-edwin-eliasson/Slutprojekt-Edwin-Eliasson/blob/master/pictures/Edit/20160606_205413.jpg)
+
+
+##Kommentar
+Det är inte jättestora förändringar på det hela, men detta kommer matcha den färdiga produkten bättre.
+
+
+#Mobilanpassning
+
+###Listor
+![](https://github.com/itggot-edwin-eliasson/Slutprojekt-Edwin-Eliasson/blob/master/pictures/Mobilanpassning/20160606_212507.jpg)
+
+
+###Skapa listor
+![](https://github.com/itggot-edwin-eliasson/Slutprojekt-Edwin-Eliasson/blob/master/pictures/Mobilanpassning/20160606_212523.jpg)
+
+
+###Grupper
+![](https://github.com/itggot-edwin-eliasson/Slutprojekt-Edwin-Eliasson/blob/master/pictures/Mobilanpassning/20160606_212532.jpg)
+
+
+###Skapa grupper
+![](https://github.com/itggot-edwin-eliasson/Slutprojekt-Edwin-Eliasson/blob/master/pictures/Mobilanpassning/20160606_212549.jpg)
+
+
+###Logga ut/ta bort grupper
+![](https://github.com/itggot-edwin-eliasson/Slutprojekt-Edwin-Eliasson/blob/master/pictures/Mobilanpassning/20160606_212616.jpg)
